@@ -1,14 +1,14 @@
 {
-	"useTabs": true,
-	"singleQuote": true,
 	"trailingComma": "none",
-	"printWidth": 100,
-	"plugins": ["prettier-plugin-svelte"],
+	"tabWidth": 2,
+	"useTabs": true,
+	"semi": true,
+	"singleQuote": true,
 	"overrides": [
 		{
-			"files": "*.svelte",
+			"files": ["*.scss", "*.css"],
 			"options": {
-				"parser": "svelte"
+				"tabWidth": 2
 			}
 		}
 	]
